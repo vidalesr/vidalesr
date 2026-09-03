@@ -1,5 +1,5 @@
 👋Hi, I'm Rosario Vidales, Postdoctoral Associate in the South Florida Terrestrial Ecosystem Lab at Florida International University.
-[South Florida Terrestrial Ecosystem Lab (https://softel.fiu.edu/)]
+[South Florida Terrestrial Ecosystem Lab] (https://softel.fiu.edu/)
 
 <!--
 **rvida018/rvida018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
